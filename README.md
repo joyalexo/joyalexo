@@ -1,16 +1,13 @@
-## Hi there 👋
+# Alex Joy
 
-<!--
-**joyalexo/joyalexo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software developer
 
-Here are some ideas to get you started:
+I enjoy bringing ideas to life. Most of my work is with **Python, Django, and JavaScript**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I’m working on
+
+I’m currently working on [RawAxys](https://rawaxys.com) and building projects to improve my skills.
+
+### Find me online
+
+[X](https://x.com/joyalexo) · [Email](mailto:onyekwelujoy92@gmail.com)
